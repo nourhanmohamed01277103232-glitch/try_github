@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ideal H2O - للتكييف والتكييفات وأجهزة معالجة المياه</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #00a3cc;
+            --dark-blue: #0f2a4a;
+            --light-bg: #f4f8fb;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
+        }
+
+        /* Hero Header Section */
+        .hero-section {
+            background: linear-gradient(rgba(15, 42, 74, 0.85), rgba(0, 163, 204, 0.8)), 
+                        url('https://images.unsplash.com/photo-1527016021513-b09758b777bd?auto=format&fit=crop&w=1500&q=80') center/cover;
+            color: white;
+            padding: 80px 0 60px 0;
+            text-align: center;
+        }
+
+        .brand-logo {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .brand-logo span {
+            color: var(--primary-color);
+            background: white;
+            padding: 2px 12px;
+            border-radius: 8px;
+        }
+
+        .contact-btn-main {
+            background-color: #25d366;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .contact-btn-main:hover {
+            background-color: #1eb954;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* Product Cards */
+        .product-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            background: white;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .product-img {
+            height: 200px;
+            object-fit: contain;
+            padding: 20px;
+        }
+
+        .btn-order {
+            background-color: var(--dark-blue);
+            color: white;
+            border-radius: 8px;
+            width: 100%;
+        }
+
+        .btn-order:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Travel Locations Badge */
+        .location-tag {
+            background: #e1f5fe;
+            color: var(--dark-blue);
+            padding: 8px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="#">ideal <span>H₂O</span></a>
+            <div class="d-flex align-items-center">
+                <a href="tel:01201501966" class="btn btn-outline-info text-white me-2">
+                    <i class="fas fa-phone-alt me-1"></i> 01201501966
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Header Section -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="brand-logo mb-2">ideal <span>H₂O</span></div>
+            <h4 class="mb-3">للتكييف والفلاتر وأنظمة معالجة المياه</h4>
+            <p class="lead mb-2">مؤسس الشركة: <strong>م/ عمرو محمد</strong></p>
+            <p class="mb-4"><i class="fas fa-map-marker-alt text-warning"></i> المقر الرئيسي: الغربية - المحلة الكبرى | <strong>الخدمة متاحة لجميع محافظات مصر</strong></p>
+            
+            <a href="https://wa.me/201201501966" target="_blank" class="contact-btn-main">
+                <i class="fab fa-whatsapp me-2"></i> اطلب الآن عبر الواتساب: 01201501966
+            </a>
+        </div>
+    </header>
+
+    <!-- Global Water Stations Feature Banner -->
+    <section class="py-4 bg-white border-bottom">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-md-4 mb-2 mb-md-0">
+                    <i class="fas fa-industry fa-2x text-info mb-2"></i>
+                    <h5>محطات مياه عالمية</h5>
+                    <small class="text-muted">تأسيس وتنفيذ محطات معالجة وتنقيه بأعلى معايير الجودة العالمية</small>
+                </div>
+                <div class="col-md-4 mb-2 mb-md-0">
+                    <i class="fas fa-truck-moving fa-2x text-info mb-2"></i>
+                    <h5>تغطية شاملة لجمهرية مصر</h5>
+                    <small class="text-muted">وصلنا بمنتجاتنا وخدماتنا لجميع المحافظات والمناطق البعيدة</small>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-shield-alt fa-2x text-info mb-2"></i>
+                    <h5>ضمان وصيانة معتمدة</h5>
+                    <small class="text-muted">قطع غيار أصلية وفنيين على أعلى مستوى من الكفاءة</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products Catalog -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold" style="color: var(--dark-blue);">معرض المنتجات والأنظمة</h2>
+            <p class="text-center text-muted mb-5">تصفح أفضل الماركات العالمية المتاحة للعرض، للطلب يرجى التواصل المباشر مع إدارة الشركة</p>
+
+            <div class="row g-4">
+                <!-- Filter 1 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <span class="product-badge">فلتر مياه</span>
+                        <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4e?auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="فلتر 7 مراحل">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">فلتر 7 مراحل R.O تايواني</h5>
+                            <p class="card-text text-muted">نظام معالجة وتنقيه متكامل مزود بمضخة ومراحل وحدة الأملاح الذائبة.</p>
+                            <span class="text-primary mb-3">الماركات: Tank, Pureite, Panasonic</span>
+                            <a href="tel:01201501966" class="btn btn-order mt-auto"><i class="fas fa-phone me-1"></i> اتصل للطلب والاستفسار</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AC 1 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <span class="product-badge bg-success">تكييفات</span>
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="تكييف انفرتر">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">تكييف سبليت إنفرتر (موفر للكهرباء)</h5>
+                            <p class="card-text text-muted">قدرات متعددة (1.5 - 2.25 - 3 حصان) بارد/ساخن بتكنولوجيا التبريد السريع.</p>
+                            <span class="text-primary mb-3">الماركات: Carrier, Sharp, LG, Tornado</span>
+                            <a href="tel:01201501966" class="btn btn-order mt-auto"><i class="fas fa-phone me-1"></i> اتصل للطلب والاستفسار</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Water Station -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <span class="product-badge bg-warning text-dark">محطات مياه</span>
+                        <img src="https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="محطات مياه">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">محطات معالجة مياه خطوط إنتاج ومصانع</h5>
+                            <p class="card-text text-muted">تصميم وتنفيذ محطات تحلية المياه بأحدث المواصفات العالمية والتكنولوجيا المتقدمة.</p>
+                            <span class="text-primary mb-3">تنفيذ مخصص حسب قدرة المحطة</span>
+                            <a href="tel:01201501966" class="btn btn-order mt-auto"><i class="fas fa-phone me-1"></i> اتصل للطلب والاستفسار</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel & Execution History Section -->
+    <section class="py-5 bg-white">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-3" style="color: var(--dark-blue);">سجل أعمالنا وخبراتنا الميدانية</h3>
+            <p class="text-muted mb-4">نفخر بتقديم خدمات التوريد والتركيب والصيانة في مختلف أنحاء جمهورية مصر العربية، حيث قمنا بتنفيذ مشاريع ومحطات في:</p>
+            <div>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> المحلة الكبرى والغربية</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> القاهرة الكبرى</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> محافظات الصعيد</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> الإسماعيلية ومدن القناة</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> الساحل الشمالي</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> واحة سيوة</span>
+                <span class="location-tag"><i class="fas fa-map-marker-alt me-1"></i> وجميع المحافظات الأخرى</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <h5 class="mb-2">ideal H2O</h5>
+            <p class="small mb-1">إدارة أ/ عمرو محمد - المحلة الكبرى، الغربية</p>
+            <p class="small mb-0">للتواصل والطلبات المباشرة: <a href="tel:01201501966" class="text-info font-weight-bold">01201501966</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
